@@ -23,7 +23,7 @@ My code doesn't always work, but when it does, I don't touch it.
 
 ### GitHub Stats
 
-![Naveen's GitHub stats](https://github-readme-stats.vercel.app/api?username=naveensheri&show_icons=true&theme=tokyonight&hide_border=true)
+![Naveen's GitHub streak](https://streak-stats.demolab.com/?user=naveensheri&theme=tokyonight&hide_border=true)
 
 ---
 
